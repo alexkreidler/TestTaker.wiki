@@ -1,1 +1,1 @@
-&copy; pending
+&copy; 2015 TestTaker Software
